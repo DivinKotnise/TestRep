@@ -1,0 +1,38 @@
+[
+  {
+    "ticket_id": "SCRUM-3",
+    "title": "Lab administrator can configure and customize the test menu for their facility",
+    "type": "feature",
+    "description": "Different labs have different capabilities. Administrators need to control which tests are available, their codes, specimen requirements, turnaround times, and pricing. As a lab administrator, users want to customize the test menu specific to their lab's capabilities, so that clinicians can only order tests that the facility actually performs.",
+    "acceptance_criteria": [
+      "Admin accesses 'Test Menu Configuration' from admin dashboard",
+      "Admin can view list of all available tests in the system (master catalog)",
+      "Admin can select tests to activate for their lab",
+      "Admin can deactivate tests no longer offered",
+      "Interface shows test details: Code, Name, Specimen Type, Turnaround Time",
+      "For each test, admin can customize display name, specimen type, turnaround time, reference range, and cost/price",
+      "Admin can add special instructions for specimen handling",
+      "Admin can mark tests as 'Stat capable' or not",
+      "Admin can set bulk pricing for test panels",
+      "Admin can create custom test panels/bundles",
+      "Admin can group related tests together for easier clinician ordering",
+      "Admin can set discounted pricing for panels",
+      "Admin can define specimen types used by lab",
+      "Admin can link tests to appropriate specimen types",
+      "System prevents ordering incompatible test + specimen combinations",
+      "Admin can set which tests are available on specific days/times",
+      "Admin can mark tests as temporarily unavailable without deleting",
+      "Admin can set cutoff times for next-day results",
+      "Clinicians see only tests currently available for their facility",
+      "System maintains audit trail of menu changes",
+      "Admin can view change history (who changed what, when)",
+      "Admin receives confirmation when changes are published",
+      "Admin can import test menu from CSV file",
+      "Admin can export current menu configuration",
+      "Admin can clone menu from another facility",
+      "Admin can activate/deactivate multiple tests at once"
+    ],
+    "confluence_ref": "https://twtaidivin.atlassian.net/wiki/spaces/~71202008d5e8416f864c04b265fbb79dd5b750/pages/edit-v2/1277953",
+    "last_updated": "2026-06-29T20:39:21.238+0530"
+  }
+]
